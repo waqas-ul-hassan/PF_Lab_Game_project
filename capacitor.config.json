@@ -1,0 +1,9 @@
+{
+  "appId": "com.retropixel.colorbynumber",
+  "appName": "Retro Pixel Art",
+  "webDir": "dist",
+  "bundledWebRuntime": false,
+  "android": {
+    "backgroundColor": "#0B0F1A"
+  }
+}

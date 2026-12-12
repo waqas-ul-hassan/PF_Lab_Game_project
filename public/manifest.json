@@ -1,0 +1,33 @@
+{
+  "id": "/",
+  "name": "Retro Pixel Art: Color-by-Number",
+  "short_name": "PixelColor",
+  "description": "Dark retro-arcade color-by-number pixel art puzzle game with collectible gallery cards, power-ups, offline play, and free draw mode.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "any",
+  "theme_color": "#0B0F1A",
+  "background_color": "#0B0F1A",
+  "categories": ["games", "puzzle", "entertainment"],
+  "icons": [
+    {
+      "src": "/pwa-192x192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "/pwa-maskable-512x512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ]
+}

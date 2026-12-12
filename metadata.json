@@ -1,0 +1,6 @@
+{
+  "name": "Pixel Card Lab",
+  "description": "Interactive Raylib C++ Pixel Art Gallery Card simulator, 24x24 pixel editor, rubric compliance auditor, and code generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
